@@ -12,6 +12,8 @@ The purpose of this lab is to learn about the use of transistors as switches and
 
 # Assmembly Procedures
 
+We assembled 5 circuits during this lab. The schematics are shown below. 
+
 Circuit 1:
 
 ![circuit 1](https://user-images.githubusercontent.com/46691767/54958209-63ea5380-4f2b-11e9-8a00-a1b1f6913953.jpg)
