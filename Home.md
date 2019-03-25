@@ -6,15 +6,15 @@
 The purpose of this lab is to learn about the use of transistors as switches and current control devices. 
 
 # Materials
-*Breadboard
-*Wires
-*270 resistor, 1k resistor, and 2.2 resistor
+* Breadboard
+* Wires
+* 270 Ohm resistor, 1 kOhm resistor, and 2.2 Ohm resistor
 
 # Assmembly Procedures
 
 # Test Equipment
-*DMM 
-*Laptop with Arduino
+* DMM 
+* Laptop with Arduino
 # Test Procedures
 
 # Test Results
