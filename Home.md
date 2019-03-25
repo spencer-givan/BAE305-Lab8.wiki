@@ -40,7 +40,7 @@ Circuit 5:
 * Laptop with Arduino
 
 # Test Procedures
-
+For each circuit, we measured the voltages at each test point
 # Test Results
 
 # Discussion
