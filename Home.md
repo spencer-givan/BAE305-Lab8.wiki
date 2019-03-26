@@ -8,6 +8,11 @@ The purpose of this lab is to learn about the use of transistors as switches and
 # Materials
 * Breadboard
 * Wires
+* Transistors
+* LEDs
+* Switches
+* Turning motor (Fan)
+* Diodes
 * 270 Ohm resistor, 1 kOhm resistor, and 2.2 Ohm resistor
 
 # Assmembly Procedures
@@ -36,11 +41,36 @@ Circuit 5:
 
 
 # Test Equipment
-* DMM 
+* Fluke DMM 
 * Laptop with Arduino
 
 # Test Procedures
-For each circuit, we measured the voltages at each test point
+For each circuit, we used the fluke to measure the voltages at each test point, the voltage across resistors, LEDs, switches, and motors. Then we calculated the currents through each of these components using Ohm's Law. 
+
+For circuit 1, we were switching an LED directly connected to a switch. We took the voltage at all the test points while the switch was turned on and while the switch was turned off. 
+
+For circuit 2, we were switching an LED connected through a transistor. We took the voltage at all the test points while the switch was turned on and while the switch was turned off.
+
+For circuit 3, we were controlling LED current through a transistor. So we took the Voltages of when the LED was at its brightest and at its dimmest points. We also chose 4 midpoints between these bright and dim levels and took the voltage at these various points. 
+
+For circuit 4, we were turning a motor on and off through a transistor. We took the voltage at all the test points while the switch was turned on and while the switch was turned off. 
+
+For circuit 5, we were controlling a motor current and speed through a transistor. We took voltages of when the fan was at its fastest and slowest speeds. We also chose 4 midpoints between these fast and slow speeds and took the voltage at these various points.
+
+For the last part of the lab we wrote an Arduino program to control the fan speed to follow states:
+a.      Off: 10 seconds
+b.	Ramp Up: 30 seconds
+c.	Full Speed: 10 seconds
+d.	Ramp Down: 30 seconds
+e.	Repeat…
+
+
 # Test Results
 
-# Discussion
+# Discussion 
+Circuit 2:
+1. How does the current through the button compare between circuits 1 and 2?
+2. What is the voltage drop (VCE) across the transistor (Q1) when the LED is on? In this state, the transistor should be operating in the saturation region. The datasheet mentions a maximum voltage drop (VCE) of 1.2V. We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How does your measured VCE  compare to the ideal or the maximum listed in the datasheet?
+Circuit 4:
+1. What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?
+2. How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
