@@ -95,12 +95,12 @@ The resistor values used in our circuit are shown below:
 ![Screen Shot 2019-03-25 at 10 01 35 PM](https://user-images.githubusercontent.com/46691767/54966151-c0f50200-4f49-11e9-84c0-93feb7cacfea.jpg)
 
 Circuit 2:
-1. How does the current through the button compare between circuits 1 and 2?
-2. What is the voltage drop (VCE) across the transistor (Q1) when the LED is on? In this state, the transistor should be operating in the saturation region. The datasheet mentions a maximum voltage drop (VCE) of 1.2V. We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How does your measured VCE  compare to the ideal or the maximum listed in the datasheet?
+1. How does the current through the button compare between circuits 1 and 2? There is more current through the button on circuit 2 than on circuit 1.
+2. What is the voltage drop (VCE) across the transistor (Q1) when the LED is on? In this state, the transistor should be operating in the saturation region. The datasheet mentions a maximum voltage drop (VCE) of 1.2V. We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How does your measured VCE  compare to the ideal or the maximum listed in the datasheet? Our measured VCE is very similar to the ideal while the switch is on (0.21V).
 
 Circuit 4:
-1. What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?
-2. How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+1. What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED? VCE is 0.08 when the motor is on. This is quite a bit lower than the circuit that switched the LED.
+2. How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required? Around 2 A is going through the motor and this current is much larger than the current that the LED circuit used. A transistor would be required.
 
 Other Discussion Questions: 
-1. How does the gain and saturation voltage vary between the circuit configurations?
+1. How does the gain and saturation voltage vary between the circuit configurations? The gain and saturation voltage is much larger on the circuit with the motor than the circuit with the LED.
