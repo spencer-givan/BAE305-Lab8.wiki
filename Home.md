@@ -75,11 +75,19 @@ Circuit 1 Values:
 
 Circuit 2 Values: 
 
+![circuit 2 values](https://user-images.githubusercontent.com/46691767/54969650-65c90c80-4f55-11e9-81fd-817bfe584c81.jpg)
+
 Circuit 3 Values:
+
+![circuit 3 values](https://user-images.githubusercontent.com/46691767/54969656-6bbeed80-4f55-11e9-8404-e03509902821.jpg)
 
 Circuit 4 Values:
 
+![circuit 4 values](https://user-images.githubusercontent.com/46691767/54969660-724d6500-4f55-11e9-8ce2-45517e8a1066.jpg)
+
 Circuit 5 Values: 
+
+![circuit 5 values](https://user-images.githubusercontent.com/46691767/54969662-78434600-4f55-11e9-9a3e-2bce63c98ccd.jpg)
 
 # Discussion 
 The resistor values used in our circuit are shown below: 
