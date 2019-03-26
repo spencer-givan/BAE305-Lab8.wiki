@@ -69,9 +69,22 @@ Our code is shown below:
 ![fan](https://user-images.githubusercontent.com/46691767/54965993-3a402500-4f49-11e9-8365-f8107349ec4a.jpg)
 
 # Test Results
+Circuit 1 Values: 
+
+![Screen Shot 2019-03-25 at 10 01 45 PM](https://user-images.githubusercontent.com/46691767/54966174-d23e0e80-4f49-11e9-82d9-0e39bdadc4b5.jpg)
+
+Circuit 2 Values: 
+
+Circuit 3 Values:
+
+Circuit 4 Values:
+
+Circuit 5 Values: 
 
 # Discussion 
 The resistor values used in our circuit are shown below: 
+
+![Screen Shot 2019-03-25 at 10 01 35 PM](https://user-images.githubusercontent.com/46691767/54966151-c0f50200-4f49-11e9-84c0-93feb7cacfea.jpg)
 
 Circuit 2:
 1. How does the current through the button compare between circuits 1 and 2?
@@ -82,4 +95,4 @@ Circuit 4:
 2. How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
 
 Other Discussion Questions: 
-How does the gain and saturation voltage vary between the circuit configurations?
+1. How does the gain and saturation voltage vary between the circuit configurations?
